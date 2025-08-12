@@ -49,7 +49,6 @@ pub mod __private {
 }
 
 mod macros;
-pub use macros::*;
 
 /// A guard object representing an open NVTX range. Construct it using the [`range!`] macro. When it
 /// goes out of scope it will call [`range_end!`].
