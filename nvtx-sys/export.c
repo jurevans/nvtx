@@ -23,6 +23,12 @@
 #define THREAD_ID syscall(SYS_gettid)
 #endif
 
+/* Threading for wasm32 */
+#if defined(__wasm32__)
+#include <sys/syscall.h>
+#define THREAD_ID 1
+#endif
+
 /* Threading for OSX */
 #if defined(__APPLE__) || defined(__MACH__) // Apple OSX and iOS (Darwin)
 #include <sys/syscall.h>
